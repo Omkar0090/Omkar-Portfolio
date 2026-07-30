@@ -1,0 +1,2 @@
+## 📌 Overview
+Welcome to the official repository for my personal developer portfolio website! Built with **HTML5, CSS3, Bootstrap 5, and JavaScript**, this site serves as an interactive hub showcasing my background as an aspiring Data Scientist, Full-Stack Developer, and Computer Science student. It features a responsive layout, clean UI/UX design, custom scroll animations, and an integrated contact system designed to connect with collaborators, recruiters, and fellow engineers.
